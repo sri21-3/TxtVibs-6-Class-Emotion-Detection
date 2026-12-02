@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+tensorflow-cpu
+scikit-learn
+joblib
+nltk
+emoji
+contractions
+numpy
