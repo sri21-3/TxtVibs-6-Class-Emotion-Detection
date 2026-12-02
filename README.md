@@ -3,7 +3,23 @@ Classify social media comments into 6 emotions
 
 Docker Image is available in dockerHub you access it using below command
 
+## Overview
+
+Multi-label NLP inference container that classifies social media comments into 6 emotion categories: **Anger**, **Fear**, **Joy**, **Neutral**, **Sadness**, and **Surprise**.
+
+Trained on the **GoEmotions** dataset (27 emotion labels plus `neutral`, 28 labels total), the fine-grained labels are mapped into these 6 broader categories during training to simplify prediction and improve label balance. For each input comment, the API scores all 6 classes and returns the **top 1–2 emotions** along with confidence percentages (using a `45%` threshold).
+
+---
+
+## Quick Start
+
+Run the container locally on port `8000`:
+
+```bash
 docker pull srivatsava1/txtvibs-6-class-emotion-detection-api:slim
+docker run -d -p 8000:8000 srivatsava1/txtvibs-6-class-emotion-detection-api:slim
+
+
 
 ## to run locally
 ## Run the API with Docker
