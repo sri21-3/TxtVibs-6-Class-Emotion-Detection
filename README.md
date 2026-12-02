@@ -18,7 +18,7 @@ Run the container locally on port `8000`:
 ```bash
 docker pull srivatsava1/txtvibs-6-class-emotion-detection-api:slim
 docker run -d -p 8000:8000 srivatsava1/txtvibs-6-class-emotion-detection-api:slim
-
+```
 
 
 ## to run locally
